@@ -14,18 +14,18 @@ This is OK for initial setup, however, in order to perform followups, better tra
 
 The new proposed structuring would be as follows - 
 1. category
-  1 circumstance
-    1 input_circumstance
-    2 output_circumstance
-      1 extent
-  2 training_queries
-  3 variables
-    1 name
-    2 type
-    3 value
-  4 responses
-    1 text
-    2 custom
+  1. circumstance
+    1. input_circumstance
+    2. output_circumstance
+      1. extent
+  2. training_queries
+  3. variables
+    1. name
+    2. type
+    3. value
+  4. responses
+    1. text
+    2. custom
 
 ### Description -
 * **category** - this is the query category (earlier known as question category in version 1)
