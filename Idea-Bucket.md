@@ -40,3 +40,52 @@ A category can have following aspects -
 * **responses** - collection of types of responses out of which 1 would be returned, as given below - 
   * **text** - textual response - collection of text responses, out of which 1 would be returned.
   * **custom** - json response - custom response json, if required to be sent back.
+
+
+
+## SAMPLE DATA JSON
+`{
+  "lang": "en-US",
+  "category": "balance-inquiry",
+  "circumstance": {
+    "input_circumstance": "",
+    "output_circumstance": "balance-inquiry_followup"
+  },
+  "training_queries": [
+    "What is my balance?",
+    "what is balance?",
+    "what is my wallet balance?"
+  ],
+  "variables": [
+    {
+      "name": "number_1",
+      "type": "@def.number",
+      "value": "$number1",
+      "io_type": "@def.input"
+    },
+    {
+      "name": "number_2",
+      "type": "@def.number",
+      "value": "$number2",
+      "io_type": "@def.output"
+    }
+  ],
+  "response": [
+    {
+      "text": [
+        "Your balance is $number2",
+        "Your wallet balance is $number2",
+        "You have $number2 in your account"
+      ],
+      "custom": ""
+    },
+    {
+      "text": [
+        "Can I help you with anything else?",
+        "Anything else?",
+        "How can I help?"
+      ],
+      "custom": ""
+    }
+  ]
+}`
