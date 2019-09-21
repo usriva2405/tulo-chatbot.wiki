@@ -41,10 +41,32 @@ A category can have following aspects -
   * **text** - textual response - collection of text responses, out of which 1 would be returned.
   * **custom** - json response - custom response json, if required to be sent back.
 
-
+## SAMPLE DATA OBJ
+`lang = en-US
+category = balance-inquiry
+circumstance
+  input_circumstance = 
+  output_circumstance = balance-inquiry_followup
+training_queries[] = What is my balance?, what is balance?, what is my wallet balance?
+variables[0]
+  name s = number_1
+  type s = @def.number
+  value s = $number1
+  io_type s = @def.input
+variables[1]
+  name s = number_2
+  type s = @def.number
+  value s = $number2
+  io_type s = @def.output
+response[0]
+  text[] = Your balance is $number2, Your wallet balance is $number2, You have $number2 in your account
+  custom[] = 
+response[1]
+  text[] = Can I help you with anything else?, Anything else?, How can I help?
+  custom[] = `
 
 ## SAMPLE DATA JSON
-`{
+{
   "lang": "en-US",
   "category": "balance-inquiry",
   "circumstance": {
@@ -88,4 +110,4 @@ A category can have following aspects -
       "custom": ""
     }
   ]
-}`
+}
