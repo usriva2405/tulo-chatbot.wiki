@@ -14,10 +14,10 @@ This is OK for initial setup, however, in order to perform followups, better tra
 
 The new proposed structuring would be as follows - 
 1. category
-  1. circumstance
-    1. input_circumstance
-    2. output_circumstance
-      1. extent
+    1. circumstance
+        1. input_circumstance
+        2. output_circumstance
+            1. extent
   2. training_queries
   3. variables
     1. name
