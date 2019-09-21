@@ -1,2 +1,42 @@
-## TODO
 This is to document the ideas which keep me awake!
+
+22nd September 2019 0216 hrs
+
+## TRAINING DATA RESTRUCTURING
+Current data is structured in a flat file as below -
+1. question
+2. question-category
+3. answer-category
+4. answer
+
+
+This is OK for initial setup, however, in order to perform followups, better training, set lifespan per query, Add alternate responses etc., better structuring is required
+
+The new proposed structuring would be as follows - 
+1. category
+  1.1 circumstance
+    1.1.1 input_circumstance
+    1.1.2 output_circumstance
+      1.1.2.1 extent
+  1.2 training_queries
+  1.3 variables
+    1.3.1 name
+    1.3.2 type
+    1.3.3 value
+  1.4 responses
+    1.4.1 text
+    1.4.2 custom
+
+### Description -
+* **category** - this is the query category (earlier known as question category in version 1)
+
+A category can have following aspects - 
+* **circumstance** - These would define the flow of data from one category to another. Also would be used for follow-up questions
+  * **input circumstance** - These would be used as foreign keys for follow up questions. if not present, it means a query is not a follow up question
+  * **output circumstance** - These would be used as primary keys for follow up questions. if not present, it means a query does not have a follow up question.
+    * **extent** - this marks for how many queries a follow up question is alive/ expected.
+* **training_queries** - These would be the collection of queries expected for a category.
+* **variables** - TBD. Not considered in first phase.
+* **responses** - collection of types of responses out of which 1 would be returned, as given below - 
+  * **text** - textual response - collection of text responses, out of which 1 would be returned.
+  * **custom** - json response - custom response json, if required to be sent back.
