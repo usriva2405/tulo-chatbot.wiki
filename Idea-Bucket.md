@@ -66,6 +66,7 @@ response[1]
   custom[] = `
 
 ## SAMPLE DATA JSON
+```json
 {
   "lang": "en-US",
   "category": "balance-inquiry",
@@ -110,4 +111,4 @@ response[1]
       "custom": ""
     }
   ]
-}
+}```
