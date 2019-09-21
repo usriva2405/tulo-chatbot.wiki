@@ -1,9 +1,7 @@
-Welcome to the ml-chatbot wiki!
+Welcome to the tulo-chatbot wiki!
 
-# ML based chatbot for banking applications
+This bot is a generic conversational bot, implemented for use case of a Banking App. (However it is easily trainable for any other use case as well.
 
-## Banking Bot
-This bot is a generic conversational bot, designed for use case of a Banking App.
 the packages are as below - 
 1. nlp_query_parser - this contains implementation of vectorization algorithms. To implement a new vectorization algorithm, add as a class to vectorizers, and reference it in the vector_factory, followed by creating an enum in vector_types.
 2. nlp_query_parser.model_selection - this contains classification models. Follows the same pattern as vectors above. I've not implemented all the algorithms.
