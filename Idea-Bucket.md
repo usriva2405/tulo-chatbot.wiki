@@ -1,6 +1,6 @@
 This is to document the ideas which keep me awake!
 
-*22nd September 2019 0216 hrs*
+*22nd Sep 2019, 0216 hrs*
 
 ## TRAINING DATA RESTRUCTURING
 Current data is structured in a flat file as below -
