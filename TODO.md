@@ -1,4 +1,4 @@
-## TODO
+Things which I believe would be most useful - 
 1. ~~Create Flask APIs - prediction function should be exposed via flask, so that it becomes implementation agnostic~~
 2. Improve architecture
 3. Add error handling and add comments
